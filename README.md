@@ -58,7 +58,6 @@ Conforme projetado no início do experimento, utilizando o modelo VGG16 como ext
 ## 📁 Estrutura do Repositório
 
 ```text
-├── images/                  # Capturas de tela e gráficos de desempenho
-│   └── training_plot.png
+├── image.png                  # Capturas de tela e gráficos de desempenho
 ├── transfer_learning.ipynb  # Notebook principal com o código e execução
 └── README.md                # Documentação do projeto
